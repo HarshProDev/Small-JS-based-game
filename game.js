@@ -7,6 +7,7 @@ const computer = document.querySelector('#computer');
 const result = document.querySelector('#msg');
 const result1 = document.querySelector('#msg1');
 const container = document.querySelector('.msg-container');
+const resetBtn = document.querySelector('#reset');
 
 const genComputerChoice = () => {
     const options = ["rock", "paper", "scissor"];
@@ -61,3 +62,13 @@ choices.forEach((choice) => {
     });
 });
 
+resetBtn.addEventListener("click", () => {
+    userScore = 0;
+    computerScore = 0;
+    user.innerText = userScore;
+    computer.innerText = computerScore;
+    result.innerText = "Play your move";
+    result1.style.display = "none";
+    result.style.backgroundColor = "#6fc8eb";
+    // container.style.backgroundColor = "#6fc8eb"; 
+})
