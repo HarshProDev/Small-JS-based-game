@@ -37,7 +37,7 @@ const playGame = (userChoice) => {
         result.style.backgroundColor = "green";
         result1.style.backgroundColor = "red";
         // container.style.backgroundColor = "green";
-        return userScore();
+        return userScore;
     } else {
         computerScore++;
         computer.innerText = computerScore;
@@ -47,7 +47,7 @@ const playGame = (userChoice) => {
         result.style.backgroundColor = "green";
         result1.style.backgroundColor = "red";
         // container.style.backgroundColor = "#d73434";
-        return computerScore();
+        return computerScore;
     }
 
     // console.log("User Score is", userScore);
